@@ -1,7 +1,7 @@
 namespace source_sourcemap;
 
 import std;
-import .internal.core;
+import .internal.source_sourcemap_core;
 
 struct OrigPos {
     ok:        bool = false,
@@ -18,7 +18,7 @@ fn sourcemap_diagnostic(rc: i64) -> const u8[:] {
 }
 
 fn map_position(gen_cols: const i64[:], orig_lines: const i64[:], orig_cols: const i64[:], target_col: i64) -> OrigPos {
-    if gen_cols.len == 0 || gen_cols.len != orig_lines.len || gen_cols.len != orig_cols.len || target_col < 0 || !core::is_sorted(gen_cols) {
+    if gen_cols.len == 0 || gen_cols.len != orig_lines.len || gen_cols.len != orig_cols.len || target_col < 0 || !source_sourcemap_core::is_sorted(gen_cols) {
         return OrigPos { ok: false, rc: 1, .. };
     }
     var best: i64 = -1;

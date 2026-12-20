@@ -1,4 +1,4 @@
-namespace core;
+namespace source_sourcemap_core;
 
 import std;
 
