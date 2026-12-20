@@ -11,5 +11,8 @@ fn main() {
     let bef = source_sourcemap::map_position(gc[..], ol[..], oc[..], 1);
     assert(!bef.ok && bef.rc == 2);
     assert(source_sourcemap::sourcemap_diagnostic(bef.rc) == "position_before_first_segment");
+    assert(source_sourcemap::sourcemap_diagnostic(99) == "unknown_error");
+    let e1 = source_sourcemap::map_position(gc[..], ol[..], oc[..], -1);
+    assert(!e1.ok && e1.rc == 1);
     print("E2E OK");
 }
