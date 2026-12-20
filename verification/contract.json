@@ -1,0 +1,8 @@
+{
+  "scope": "源码映射（SourceMap）坐标反查器，在单调列偏移段表中查找不大于目标列的最大映射段并换算原始行列位置。",
+  "domain": "生成列号 0..10 与单调段表组合共 24 组源码坐标映射。",
+  "mutant": [
+    "        if gen_cols[i] <= target_col {",
+    "        if gen_cols[i] < target_col {"
+  ]
+}
