@@ -1,6 +1,6 @@
 # k-source-sourcemap
 
-K0910 · 源码映射 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0910 · 源码映射 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 源码映射（SourceMap）坐标反查器，在单调列偏移段表中查找不大于目标列的最大映射段并换算原始行列位置。
 
@@ -11,7 +11,7 @@ K0910 · 源码映射 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import source_sourcemap;`：
 
 ```sh
-k add kense-labs/k-source-sourcemap --version "^0.1.0"
+k add kense-labs/k-source-sourcemap --version "^0.1.1"
 k lock
 k audit
 ```
